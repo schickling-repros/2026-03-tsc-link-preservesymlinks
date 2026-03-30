@@ -1,0 +1,10 @@
+{
+  "name": "@library/utils",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "effect": "3.21.0"
+  }
+}

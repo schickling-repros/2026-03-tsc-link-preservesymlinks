@@ -1,0 +1,8 @@
+{
+  "name": "app",
+  "type": "module",
+  "dependencies": {
+    "@library/utils": "link:../../repos/library/packages/utils",
+    "effect": "3.21.0"
+  }
+}
